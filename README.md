@@ -1,7 +1,7 @@
 # Tekken Tables
 
 T8 Table:
-<br>For version: 3.02.01
+<br>For version: 3.02.02
 <br>Contains a frame history display. Use the Inject Frame History script to enable it, it can be hidden via Insert key.
 
 T6 Arcade Table:
